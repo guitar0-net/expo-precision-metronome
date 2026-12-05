@@ -83,6 +83,22 @@
       "matchManagers": ["github-actions"],
       "groupName": "github-actions",
       "labels": ["dependencies", "ci"]
+    },
+
+    {
+      "description": "The library build.gradle declares no repositories, so Renovate looks only in Maven Central; androidx packages live in Google Maven.",
+      "matchDatasources": ["maven"],
+      "registryUrls": [
+        "https://repo.maven.apache.org/maven2",
+        "https://dl.google.com/dl/android/maven2/"
+      ]
+    },
+
+    {
+      "description": "React Native and Expo Android builds target JDK 17; a new JDK major is a manual migration.",
+      "matchDepNames": ["java-jdk"],
+      "matchUpdateTypes": ["major"],
+      "enabled": false
     }
   ]
 }
