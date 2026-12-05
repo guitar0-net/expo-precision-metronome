@@ -35,7 +35,6 @@ __tests__
 # Project documentation not needed by consumers
 /CLAUDE.md
 /CONTRIBUTING.md
-/CODE_OF_CONDUCT.md
 
 # Dev/tooling config files (hidden files are not covered by /.*/  which only matches dirs)
 /.editorconfig

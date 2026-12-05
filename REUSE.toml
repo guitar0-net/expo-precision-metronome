@@ -19,7 +19,6 @@ path = [
   ".github/**",
   "CHANGELOG.md",
   "CONTRIBUTING.md",
-  "CODE_OF_CONDUCT.md",
   "README.md",
 ]
 precedence = "closest"
