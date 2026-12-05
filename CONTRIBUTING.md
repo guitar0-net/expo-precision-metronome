@@ -6,6 +6,9 @@ SPDX-License-Identifier: MIT
 
 # Contributing
 
+> Start with the [organization contributing guide](https://github.com/guitar0-net/.github/blob/main/CONTRIBUTING.md): it covers issues, branches,
+> commits, pull requests, and licensing of contributions. This file covers only what is specific to this package.
+
 ## Prerequisites
 
 - Node 18+
@@ -84,4 +87,4 @@ A `commit-msg` hook enforces this automatically via commitlint.
 
 ## Code of Conduct
 
-Please read [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) before contributing.
+Please read the [Code of Conduct](https://github.com/guitar0-net/.github/blob/main/CODE_OF_CONDUCT.md) before contributing.
