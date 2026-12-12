@@ -86,11 +86,12 @@
     },
 
     {
-      "description": "The library build.gradle declares no repositories, so Renovate looks only in Maven Central; androidx packages live in Google Maven.",
+      "description": "The library build.gradle declares no repositories, so Renovate looks only in Maven Central; androidx packages live in Google Maven and Gradle plugins (ktlint) in the Gradle Plugin Portal.",
       "matchDatasources": ["maven"],
       "registryUrls": [
         "https://repo.maven.apache.org/maven2",
-        "https://dl.google.com/dl/android/maven2/"
+        "https://dl.google.com/dl/android/maven2/",
+        "https://plugins.gradle.org/m2/"
       ]
     },
 
